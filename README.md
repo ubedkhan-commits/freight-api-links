@@ -37,6 +37,7 @@ A curated collection of API links and resources for freight-related websites and
 | **Stamps.com** | https://developer.stamps.com/ | Shipping automation platform |
 | **ShipStation** | https://shipstation.com/api | Centralized shipping management |
 | **Fulfillment.com** | https://api.fulfillment.com/docs | Order and shipment fulfillment |
+| **TruckerFetch** | https://truckerfetch.com/api | Source-dated FMCSA data for U.S. motor carrier, operating authority, and insurance filing research. Requires an active Pro plan. |
 
 ---
 
